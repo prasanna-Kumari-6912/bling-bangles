@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bling Bangle</title>
+
+    <style>
+        body {
+            font-family: Arial, "Times New Roman", sans-serif;
+            margin: 0;
+            padding-bottom: 70px;
+            background-color: white;
+        }
+
+        /* HEADER */
+        header {
+            display: flex;
+            align-items: center;
+            gap: 100px;
+            padding: 10px 30px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .logo {
+            font-size: 40px;
+            font-weight: bold;
+            color: black;
+        }
+
+        /* SEARCH */
+        .search-box {
+            display: flex;
+            align-items: center;
+        }
+
+        .search-box input {
+            padding: 10px;
+            width: 250px;
+            border: 1px solid #aaa;
+            border-right: none;
+        }
+
+        .search-box button {
+            padding: 10px 40px;
+            border: 1px solid #aaa;
+            cursor: pointer;
+            background: #f2f2f2;
+        }
+
+        .icon-box {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+        }
+
+        .icon-img {
+            width: 30px;
+            height: 30px;
+            object-fit: contain;
+            margin-right: 12px;
+        }
+
+        /* NAV */
+        nav {
+            margin-left: auto;
+        }
+
+        nav a {
+            color: black;
+            margin: 0 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #F43397;
+            text-decoration: underline;
+        }
+
+        nav a.active {
+            color: #F43397;
+            border-bottom: 2px solid #F43397;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 60px 80px;
+            background-color: #F4C2C2;
+        }
+
+        .hero-text {
+            max-width: 50%;
+        }
+
+        .hero-text h1 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .hero-text p {
+            font-size: 18px;
+            margin-bottom: 25px;
+            color: #555;
+        }
+
+        .hero-btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background-color: #F43397;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 4px;
+        }
+
+        .hero-btn:hover {
+            background-color: #d92f82;
+        }
+
+        .hero-image img {
+            width: 420px;
+            border-radius: 8px;
+        }
+
+        /* PRODUCTS */
+        .products {
+            padding: 50px 80px;
+            background-color: #fff;
+        }
+
+        .products h2 {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 32px;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .product-card {
+            border: 1px solid #ddd;
+            padding: 20px;
+            text-align: center;
+            border-radius: 6px;
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 270px;
+            object-fit: cover;
+            margin-bottom: 15px;
+        }
+
+        .product-card h3 {
+            margin-bottom: 8px;
+        }
+
+        .price {
+            font-weight: bold;
+            margin-bottom: 12px;
+        }
+
+        .product-card button {
+            padding: 20px 30px;
+            background-color: #F43397;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        .product-card button:hover {
+            background-color: #d92f82;
+        }
+/* COLLECTIONS SECTION */
+.collections {
+    padding: 50px 80px;
+    background-color: #FADADD; /* light baby pink */
+}
+
+.collections h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+.collection-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.collection-card {
+    text-align: center;
+    border-radius: 8px;
+    background-color: white;
+    padding: 15px;
+}
+
+.collection-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+.collection-card h3 {
+    font-size: 18px;
+}
+/* FOOTER */
+.footer {
+    background-color: #333;
+    color: #fff;
+    padding: 40px 80px 20px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    margin-bottom: 30px;
+}
+
+.footer-section h3,
+.footer-section h4 {
+    margin-bottom: 15px;
+}
+
+.footer-section p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section ul li {
+    margin-bottom: 8px;
+}
+
+.footer-section ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer-section ul li a:hover {
+    text-decoration: underline;
+    color: #F4C2C2;
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #555;
+    padding-top: 15px;
+    font-size: 13px;
+}
+
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Bling Bangle</div>
+
+    <form class="search-box">
+        <input type="text" placeholder="Search bangles...">
+        <button type="submit">🔍</button>
+    </form>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="collection.html">Collection</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="icon-box">
+        <a href="cart.html">
+            <img src="images/bangless.png" class="icon-img" alt="Cart">
+        </a>
+        <a href="profile.html">
+            <img src="images/profilee.jpg" class="icon-img" alt="Profile">
+        </a>
+    </div>
+</header>
+
+<main>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Elegant Bangles for Every Occasion</h1>
+            <p>Traditional and modern bangles crafted for beauty and comfort.</p>
+            <a href="collection.html" class="hero-btn">Shop Collection</a>
+        </div>
+
+        <div class="hero-image">
+            <img src="images/herobangle.jpg" alt="Bangles Collection">
+        </div>
+    </section>
+
+    <!-- PRODUCTS SECTION -->
+    <section class="products">
+        <h2>Featured Bangles</h2>
+
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="images/bangle1.jpg" alt="Gold Plated Bangles">
+                <h3>Gold Plated Bangles</h3>
+                <p class="price">₹1,299</p>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="images/bangle2.jpg" alt="Glass Bangles">
+                <h3>Glass Bangles</h3>
+                <p class="price">₹799</p>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="images/bangle3.jpg" alt="Bridal Bangles">
+                <h3>Bridal Bangles</h3>
+                <p class="price">₹1,999</p>
+                <button>Add to Cart</button>
+            </div>
+        </div>
+<!-- COLLECTIONS SECTION -->
+<section class="collections">
+    <h2>Shop by Collection</h2>
+
+    <div class="collection-grid">
+
+        <a href="collection.html" class="collection-card">
+            <img src="images/collection-gold.jpg" alt="Gold Bangles">
+            <h3>Gold Bangles</h3>
+        </a>
+
+        <a href="collection.html" class="collection-card">
+            <img src="images/collection-glass.jpg" alt="Glass Bangles">
+            <h3>Glass Bangles</h3>
+        </a>
+
+        <a href="collection.html" class="collection-card">
+            <img src="images/collection-bridal.jpg" alt="Bridal Bangles">
+            <h3>Bridal Bangles</h3>
+        </a>
+
+    </div>
+</section>
+
+    </section>
+
+</main>
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="footer-content">
+
+        <div class="footer-section">
+            <h3>Bling Bangles</h3>
+            <p>Elegant bangles crafted with tradition and modern design.</p>
+        </div>
+
+        <div class="footer-section">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="collection.html">Collection</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-section">
+            <h4>Contact</h4>
+            <p>Email: info@blingbangle.com</p>
+            <p>Location: India</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Treasury Crafts. All rights reserved.</p>
+    </div>
+</footer>
+
+</body>
+</html>

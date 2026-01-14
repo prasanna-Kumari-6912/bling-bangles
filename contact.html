@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Treasury Crafts</title>
+
+    <style>
+        body {
+            font-family: Arial, "Times New Roman", sans-serif;
+            margin: 0;
+            background-color: #FCE4EC;
+        }
+
+        /* HEADER */
+        header {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            padding: 10px 30px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .logo {
+            font-size: 40px;
+            font-weight: bold;
+        }
+
+        nav {
+            margin-left: auto;
+        }
+
+        nav a {
+            margin: 0 10px;
+            text-decoration: none;
+            font-weight: bold;
+            color: black;
+        }
+
+        nav a:hover {
+            color: #F43397;
+        }
+
+        .icon-box {
+            display: flex;
+            gap: 15px;
+        }
+
+        .icon-img {
+            width: 30px;
+        }
+
+        /* PAGE TITLE */
+        .contact-title {
+            background-color: #F48FB1;
+            text-align: center;
+            padding: 50px;
+        }
+
+        .contact-title h1 {
+            font-size: 36px;
+        }
+
+        /* CONTACT SECTION */
+        .contact-section {
+            padding: 60px 80px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+        }
+
+        /* CONTACT INFO */
+        .contact-info h2 {
+            margin-bottom: 15px;
+        }
+
+        .contact-info p {
+            margin-bottom: 12px;
+            color: #555;
+            font-size: 16px;
+        }
+
+        /* CONTACT FORM */
+        .contact-form {
+            background-color: #F8BBD0;
+            padding: 30px;
+            border-radius: 10px;
+        }
+
+        .contact-form h2 {
+            margin-bottom: 20px;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #aaa;
+            border-radius: 4px;
+            font-family: inherit;
+        }
+
+        .contact-form textarea {
+            resize: none;
+            height: 120px;
+        }
+
+        .contact-form button {
+            padding: 10px 25px;
+            background-color: #F43397;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .contact-form button:hover {
+            background-color: #d92f82;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: #333;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+            font-size: 13px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Bling Bangle</div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="collection.html">Collection</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="icon-box">
+        <img src="images/bangless.png" class="icon-img" alt="Cart">
+        <img src="images/profilee.jpg" class="icon-img" alt="Profile">
+    </div>
+</header>
+
+<!-- PAGE TITLE -->
+<section class="contact-title">
+    <h1>Contact Us</h1>
+</section>
+
+<!-- CONTACT CONTENT -->
+<section class="contact-section">
+
+    <div class="contact-info">
+        <h2>Get in Touch</h2>
+        <p>Email: info@blingbangle.com</p>
+        <p>Phone: +91 98765 43210</p>
+        <p>Location: India</p>
+        <p>
+            Feel free to reach out to us for any queries related to our
+            bangle collections or designs.
+        </p>
+    </div>
+
+    <div class="contact-form">
+        <h2>Send a Message</h2>
+        <form>
+            <input type="text" placeholder="Your Name">
+            <input type="email" placeholder="Your Email">
+            <textarea placeholder="Your Message"></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </div>
+
+</section>
+
+<footer>
+    © 2026 Treasury Crafts. All rights reserved.
+</footer>
+
+</body>
+</html>

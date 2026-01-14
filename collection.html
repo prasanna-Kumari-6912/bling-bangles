@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collections | Treasury Crafts</title>
+
+    <style>
+        body {
+            font-family: Arial, "Times New Roman", sans-serif;
+            margin: 0;
+            background-color: #FCE4EC;
+        }
+
+        /* HEADER */
+        header {
+            display: flex;
+            align-items: center;
+            gap: 100px;
+            padding: 10px 30px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .logo {
+            font-size: 40px;
+            font-weight: bold;
+        }
+
+        /* SEARCH */
+        .search-box {
+            display: flex;
+            align-items: center;
+        }
+
+        .search-box input {
+            padding: 10px;
+            width: 300px;
+            border: 1px solid #aaa;
+            border-right: none;
+        }
+
+        .search-box button {
+            padding: 10px 40px;
+            border: 1px solid #aaa;
+            cursor: pointer;
+            background: #f2f2f2;
+        }
+
+        nav {
+            margin-left: auto;
+        }
+
+        nav a {
+            margin: 0 10px;
+            text-decoration: none;
+            font-weight: bold;
+            color: black;
+        }
+
+        nav a:hover {
+            color: #F43397;
+        }
+
+        .icon-box {
+            display: flex;
+            gap: 15px;
+        }
+
+        .icon-img {
+            width: 30px;
+        }
+
+        /* PAGE TITLE */
+        .page-title {
+            text-align: center;
+            padding: 40px;
+            background-color: #F06292;
+
+        }
+
+        .page-title h1 {
+            font-size: 36px;
+        }
+
+        /* COLLECTION GRID */
+        .collection-products {
+            padding: 60px 80px;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .product-card {
+            border: 1px solid #ddd;
+            padding: 20px;
+            text-align: center;
+            border-radius: 6px;
+            background-color: #FADADD;
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            margin-bottom: 15px;
+        }
+
+        .product-card h3 {
+            margin-bottom: 8px;
+        }
+
+        .price {
+            font-weight: bold;
+            margin-bottom: 12px;
+        }
+
+        .product-card button {
+            padding: 10px 20px;
+            background-color: #F43397;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        .product-card button:hover {
+            background-color: #d92f82;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: #333;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+            font-size: 13px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Bling Bangle</div>
+
+    <!-- FIXED SEARCH FORM -->
+    <form class="search-box">
+        <input type="text" placeholder="Search bangles...">
+        <button type="submit">🔍</button>
+    </form>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="collection.html">Collection</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="icon-box">
+        <img src="images/bangless.png" class="icon-img" alt="Cart">
+        <img src="images/profilee.jpg" class="icon-img" alt="Profile">
+    </div>
+</header>
+
+<section class="page-title">
+    <h1>Our Collections</h1>
+</section>
+
+<section class="collection-products">
+    <div class="product-grid">
+
+        <div class="product-card">
+            <img src="images/bangle1.jpg" alt="Gold Bangles">
+            <h3>Gold Bangles</h3>
+            <p class="price">₹1,299</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="images/bangle2.jpg" alt="Glass Bangles">
+            <h3>Glass Bangles</h3>
+            <p class="price">₹799</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="images/bangle3.jpg" alt="Bridal Bangles">
+            <h3>Bridal Bangles</h3>
+            <p class="price">₹1,999</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="images/bangle4.jpg" alt="Traditional Bangles">
+            <h3>Traditional Bangles</h3>
+            <p class="price">₹899</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="images/bangle5.jpg" alt="Designer Bangles">
+            <h3>Designer Bangles</h3>
+            <p class="price">₹1,499</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="images/bangle6.jpg" alt="Daily Wear Bangles">
+            <h3>Daily Wear Bangles</h3>
+            <p class="price">₹599</p>
+            <button>Add to Cart</button>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    © 2026 Treasury Crafts. All rights reserved.
+</footer>
+
+</body>
+</html>
